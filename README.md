@@ -20,7 +20,6 @@ Crypto-Quant-Strategies/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
-├── AUDIT_NOTES.md
 ├── btc/
 │   ├── README.md
 │   ├── BTC_USDT.ipynb
