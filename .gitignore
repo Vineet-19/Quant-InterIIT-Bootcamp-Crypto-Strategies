@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Local market-data cache
+data/
+cache/
+
+# Generated outputs (keep supplied tracked results; ignore future run output)
+btc/figures/generated/
+eth/results/
